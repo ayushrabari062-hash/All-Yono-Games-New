@@ -1,0 +1,65 @@
+ALL YONO GAMES — SEO TECHNICAL PATCH
+Prepared: 2026-12-12
+Canonical domain: https://playallyonogames.com/
+
+CHANGES APPLIED
+- Added self-referencing canonical URLs to 97 HTML pages.
+- Added explicit robots directives and Open Graph title/description/URL metadata.
+- Added a missing meta description where one was absent.
+- Fixed 46 broken local image references by matching the actual supplied image filenames.
+- Rebuilt sitemap.xml with 72 indexable URLs and lastmod dates.
+- Kept the existing page filenames, outbound destinations, content, and visual styles intact.
+- Added noindex,follow to 25 near-duplicate/thin keyword-variation pages. They remain accessible to visitors but are excluded from the sitemap.
+
+PAGES CURRENTLY SET TO NOINDEX
+- all-new-yono-apps.html
+- all-yono-2026.html
+- all-yono-games-apps.html
+- all-yono-games-download.html
+- all-yono-games-for-android.html
+- all-yono.html
+- arcade-games.html
+- best-yono-games.html
+- rummy-365.html
+- rummy-games.html
+- slot-games.html
+- top-yono-games.html
+- yono-777-download.html
+- yono-all-games.html
+- yono-app-apk-2026.html
+- yono-game.html
+- yono-games-app.html
+- yono-games-hub.html
+- yono-games-list-2026.html
+- yono-games-online.html
+- yono-rummy-download.html
+- yono-rummy-refer.html
+- yono-slot-download.html
+- yono-vip-download.html
+- yonogames-2026.html
+
+IMPORTANT LIMITATIONS
+- This ZIP has not been published to GitHub Pages. Upload/commit the extracted folder contents to the existing live repository only after checking the diff.
+- The live domain could not be fetched from this execution environment, so DNS, HTTP status, redirects, SSL, and live response headers remain unverified.
+- Search Console is not connected here. No indexing request has been submitted.
+- The sitemap helps discovery; it does not guarantee indexing or ranking.
+
+AFTER DEPLOYMENT — SEARCH CONSOLE
+1. Verify both https://playallyonogames.com/ and https://www.playallyonogames.com/ URL-prefix properties (and confirm which host redirects to the preferred one).
+2. Open Page indexing and inspect the exact reason for the zero-impression/zero-index state. Also check Manual actions, Security issues, and Removals.
+3. Submit https://playallyonogames.com/sitemap.xml again.
+4. Run URL Inspection > Test Live URL for the homepage and priority pages. Request indexing for the homepage and a small set of genuinely useful pages only.
+5. Check the Google-selected canonical in URL Inspection after recrawl.
+
+PRIORITY URLS TO INSPECT
+- https://playallyonogames.com/
+- https://playallyonogames.com/all-yono-games.html
+- https://playallyonogames.com/all-yono-apps.html
+- https://playallyonogames.com/all-rummy-apps.html
+- https://playallyonogames.com/latest-yono-games.html
+- https://playallyonogames.com/yono-games-2026.html
+- https://playallyonogames.com/about.html
+- https://playallyonogames.com/privacy.html
+
+CONTENT / LEGAL REVIEW STILL REQUIRED
+The app pages use a highly repeated template. Before expanding their index coverage, add verified, app-specific facts (developer/operator, supported OS, actual package/source, update date, permissions, fees, withdrawal conditions where lawfully applicable, and a genuine independent review). Do not invent bonuses, payout guarantees, safety claims, or app verification. Confirm current Indian law and age/eligibility restrictions before promoting any real-money gaming service.
