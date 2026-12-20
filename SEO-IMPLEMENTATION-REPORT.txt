@@ -1,65 +1,31 @@
-ALL YONO GAMES — SEO TECHNICAL PATCH
-Prepared: 2026-12-12
-Canonical domain: https://playallyonogames.com/
+ALL YONO GAMES WEBSITE REFRESH – 20 DECEMBER 2026
 
-CHANGES APPLIED
-- Added self-referencing canonical URLs to 97 HTML pages.
-- Added explicit robots directives and Open Graph title/description/URL metadata.
-- Added a missing meta description where one was absent.
-- Fixed 46 broken local image references by matching the actual supplied image filenames.
-- Rebuilt sitemap.xml with 72 indexable URLs and lastmod dates.
-- Kept the existing page filenames, outbound destinations, content, and visual styles intact.
-- Added noindex,follow to 25 near-duplicate/thin keyword-variation pages. They remain accessible to visitors but are excluded from the sitemap.
+Updated primary SEO focus:
+- All Yono Games (homepage and all-yono-games.html)
+- Yono Games (homepage and Yono Games directory/internal links)
 
-PAGES CURRENTLY SET TO NOINDEX
-- all-new-yono-apps.html
-- all-yono-2026.html
-- all-yono-games-apps.html
-- all-yono-games-download.html
-- all-yono-games-for-android.html
-- all-yono.html
-- arcade-games.html
-- best-yono-games.html
-- rummy-365.html
-- rummy-games.html
-- slot-games.html
-- top-yono-games.html
-- yono-777-download.html
-- yono-all-games.html
-- yono-app-apk-2026.html
-- yono-game.html
-- yono-games-app.html
-- yono-games-hub.html
-- yono-games-list-2026.html
-- yono-games-online.html
-- yono-rummy-download.html
-- yono-rummy-refer.html
-- yono-slot-download.html
-- yono-vip-download.html
-- yonogames-2026.html
+Other Games / Diwa category:
+- Added a working homepage category tab for 22 Diwa listings.
+- Added all-diwa-games.html, all-diwa.html and other-games.html.
+- Added 22 individual Diwa information pages under apps/.
+- Added all supplied Diwa destination URLs, including corrected Diwa Slot and Diwa Rummy URLs and latest Diwa Joy/Diwa Avt URLs.
 
-IMPORTANT LIMITATIONS
-- This ZIP has not been published to GitHub Pages. Upload/commit the extracted folder contents to the existing live repository only after checking the diff.
-- The live domain could not be fetched from this execution environment, so DNS, HTTP status, redirects, SSL, and live response headers remain unverified.
-- Search Console is not connected here. No indexing request has been submitted.
-- The sitemap helps discovery; it does not guarantee indexing or ranking.
+Yono additions:
+- Added Cash Rummy, 123 Rummy, Rush Gala and Spin Dost listings and pages.
+- Updated the existing Spin Rummy page with the supplied destination URL and image filename.
+- Homepage has 64 Yono entries (the original 60 included Spin Rummy, so the four genuinely new entries increase the total to 64).
 
-AFTER DEPLOYMENT — SEARCH CONSOLE
-1. Verify both https://playallyonogames.com/ and https://www.playallyonogames.com/ URL-prefix properties (and confirm which host redirects to the preferred one).
-2. Open Page indexing and inspect the exact reason for the zero-impression/zero-index state. Also check Manual actions, Security issues, and Removals.
-3. Submit https://playallyonogames.com/sitemap.xml again.
-4. Run URL Inspection > Test Live URL for the homepage and priority pages. Request indexing for the homepage and a small set of genuinely useful pages only.
-5. Check the Google-selected canonical in URL Inspection after recrawl.
+UX and technical:
+- Replaced the disabled Coming Later tab with a working Yono Games / Other Games tab switcher.
+- Added working search filtering for the active category.
+- Converted homepage app cards into responsive horizontal rows.
+- Replaced old bonus/withdrawal claims on homepage cards with neutral directory descriptions.
+- Fixed the homepage script reference by adding assets/js/script.js.
+- Updated the All Yono Games SEO page and sitemap.
+- Set broad near-duplicate Yono SEO variants to noindex,follow to keep focus on the main target pages.
 
-PRIORITY URLS TO INSPECT
-- https://playallyonogames.com/
-- https://playallyonogames.com/all-yono-games.html
-- https://playallyonogames.com/all-yono-apps.html
-- https://playallyonogames.com/all-rummy-apps.html
-- https://playallyonogames.com/latest-yono-games.html
-- https://playallyonogames.com/yono-games-2026.html
-- https://playallyonogames.com/about.html
-- https://playallyonogames.com/privacy.html
+IMPORTANT IMAGE NOTE:
+The supplied All-Yono-Games ZIP did not contain the 22 Diwa image files referenced by the separately uploaded index.html, nor the five newly named Yono image files. To avoid broken image paths, this build includes simple generic placeholder tiles using the requested filenames. They are NOT official app logos. Replace them with the actual image files before publishing if you have the originals.
 
-CONTENT / LEGAL REVIEW STILL REQUIRED
-The app pages use a highly repeated template. Before expanding their index coverage, add verified, app-specific facts (developer/operator, supported OS, actual package/source, update date, permissions, fees, withdrawal conditions where lawfully applicable, and a genuine independent review). Do not invent bonuses, payout guarantees, safety claims, or app verification. Confirm current Indian law and age/eligibility restrictions before promoting any real-money gaming service.
+IMPORTANT SEO NOTE:
+No website code change can guarantee Google rankings or traffic within seven days. This build improves crawlability, structure, page relevance, navigation and indexability, but indexing and ranking are controlled by Google and depend on competition, quality, authority and user signals.
